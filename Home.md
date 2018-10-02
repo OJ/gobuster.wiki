@@ -1,1 +1,9 @@
-Welcome to the gobuster wiki!
+This wiki is pretty lean. If you're looking for detail on how to use `gobuster` then the best best is to [read the README](https://github.com/OJ/gobuster/blob/master/README.md).
+
+## Open Collective History
+
+As we [mentioned on our Open Collective page](https://opencollective.com/gobuster/updates/for-a-good-cause), we're happy to collection donations that we will share with different charities over the lifetime of the project. This section aims to show where the funds are going and to provide transparency of the process so you don't think we're keeping anything for ourselves.
+
+Thanks again to everyone who is supporting the initiative.
+
+* September 2018 - `$655` - [[White Ribbon Australia|201809-WhiteRibbon]]
