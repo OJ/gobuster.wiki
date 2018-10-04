@@ -21,3 +21,9 @@ Total Balance: `$654.64`
 | 14/09/2018 11:29 | USD                 | USD           | 20                 | -1             | -1                        | -1.18                       | 16.82            | 2018-09-14T01:29:19.000Z |
 | 14/09/2018 11:25 | USD                 | USD           | 25                 | -1.25          | -1.25                     | -1.4                        | 21.1             | 2018-09-14T01:25:46.000Z |
 | 14/09/2018 11:25 | USD                 | USD           | 20                 | -1             | -1                        | -1.08                       | 16.92            | 2018-09-14T01:25:45.000Z |
+
+## Donation Transparency
+
+![Expense Creation](https://user-images.githubusercontent.com/28896/46450650-be54f380-c7d5-11e8-9a71-6e74db244260.png)
+![Expense Approval](https://user-images.githubusercontent.com/28896/46450688-ef352880-c7d5-11e8-9be7-0bc0ab2fcdff.png)
+![Approved Expense](https://user-images.githubusercontent.com/28896/46450699-0542e900-c7d6-11e8-8d41-df1c16924494.png)
