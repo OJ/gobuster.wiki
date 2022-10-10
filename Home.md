@@ -1,4 +1,4 @@
-This wiki is pretty lean. If you're looking for detail on how to use `gobuster` then the best best is to [read the README](https://github.com/OJ/gobuster/blob/master/README.md).
+This wiki is pretty lean. If you're looking for detail on how to use `gobuster` then the best move is to [read the README](https://github.com/OJ/gobuster/blob/master/README.md).
 
 ## Open Collective History
 
