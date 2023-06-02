@@ -6,5 +6,5 @@ As we [mentioned on our Open Collective page](https://opencollective.com/gobuste
 
 Thanks again to everyone who is supporting the initiative.
 
-* September 2018 - `USD $655` - White Ribbon Australia
-* June 2023 - `USD $500` - Kids Helpline (via [Yourtown](https://yourtown.com.au/donate))
+* [September 2018 - `USD $655`](https://opencollective.com/gobuster/expenses/5173) - White Ribbon Australia (unfortunately no longer exists)
+* [June 2023 - `USD $500`](https://opencollective.com/gobuster/expenses/142097) - Kids Helpline (via [Yourtown](https://yourtown.com.au/donate))
